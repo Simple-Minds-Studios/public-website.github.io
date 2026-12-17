@@ -1,8 +1,10 @@
-# Simple Minds Studios
+# Atlas Museum — Simple Minds Studios
 
 **A studio for intelligent systems — clarity for human systems.**
 
-This repository powers the public website and project hub for **Simple Minds Studios**, the independent creative and systems practice of Bart Salazar in Hart, Michigan.
+This repository preserves **Atlas Museum**, an independent museum interaction prototype by Simple Minds Studios. It is not the canonical studio website.
+
+The canonical public website is [simplemindsstudios.com](https://simplemindsstudios.com/), maintained in the [organization website repository](https://github.com/Simple-Minds-Studios/simplemindsstudios.github.io).
 
 ## What the studio explores
 
@@ -30,7 +32,7 @@ The website is the curated exhibition. GitHub is the working archive containing 
 
 ## Status
 
-Active studio website and evolving portfolio archive. New exhibits, research, films, images, and experimental projects will be added as they are prepared.
+Independent museum interaction prototype, preserved separately from the canonical studio website.
 
 ## Rights and use
 
@@ -43,7 +45,6 @@ See [`repository-standard/LICENSE`](repository-standard/LICENSE), [`repository-s
 **Created by Bart Salazar / Simple Minds Studios**  
 Hart, Michigan — 2026
 
-*Support your local dreamer.*
 
 
 ## Public presentation
